@@ -1,2 +1,4 @@
 /infra/.env
 /infra/terraform/plan.out
+.idea
+/infra/terraform/.terraform
