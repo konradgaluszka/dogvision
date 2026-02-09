@@ -4,3 +4,4 @@
 /infra/terraform/.terraform
 /frontend/out/
 /frontend/node_modules/
+/frontend/.next/
