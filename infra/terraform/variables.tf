@@ -13,3 +13,9 @@ variable "tags" {
   description = "Tags to apply to resources."
   default     = {}
 }
+
+variable "cloudfront_price_class" {
+  type        = string
+  description = "CloudFront price class."
+  default     = "PriceClass_100"
+}
