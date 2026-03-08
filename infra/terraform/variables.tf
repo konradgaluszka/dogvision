@@ -19,3 +19,19 @@ variable "cloudfront_price_class" {
   description = "CloudFront price class."
   default     = "PriceClass_100"
 }
+
+variable "domain_name" {
+  type        = string
+  description = "Primary domain name for CloudFront (e.g., dogvision.pl)."
+}
+
+variable "subject_alternative_names" {
+  type        = list(string)
+  description = "Additional domain names for the ACM certificate."
+  default     = []
+}
+
+variable "acm_validation_record_fqdns" {
+  type        = list(string)
+  description = "FQDNs for ACM DNS validation records (set after creating the cert)."
+}

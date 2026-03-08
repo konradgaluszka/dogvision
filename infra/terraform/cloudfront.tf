@@ -10,6 +10,7 @@ resource "aws_cloudfront_distribution" "dogvision" {
   enabled             = true
   default_root_object = "index.html"
   price_class         = var.cloudfront_price_class
+  aliases             = concat([var.domain_name], var.subject_alternative_names)
 
   origin {
     domain_name              = aws_s3_bucket.dogvision.bucket_regional_domain_name
@@ -22,7 +23,7 @@ resource "aws_cloudfront_distribution" "dogvision" {
     cached_methods   = ["GET", "HEAD"]
     target_origin_id = "dogvision-s3-origin"
 
-    viewer_protocol_policy = "allow-all"
+    viewer_protocol_policy = "redirect-to-https"
     compress               = true
 
     forwarded_values {
@@ -41,10 +42,14 @@ resource "aws_cloudfront_distribution" "dogvision" {
   }
 
   viewer_certificate {
-    cloudfront_default_certificate = true
+    acm_certificate_arn      = aws_acm_certificate.dogvision.arn
+    ssl_support_method       = "sni-only"
+    minimum_protocol_version = "TLSv1.2_2021"
   }
 
   tags = var.tags
+
+  depends_on = [aws_acm_certificate_validation.dogvision]
 }
 
 data "aws_iam_policy_document" "dogvision_cf_access" {
