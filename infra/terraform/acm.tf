@@ -12,7 +12,10 @@ resource "aws_acm_certificate" "dogvision" {
 resource "aws_acm_certificate_validation" "dogvision" {
   provider                = aws.us_east_1
   certificate_arn         = aws_acm_certificate.dogvision.arn
-  validation_record_fqdns = var.acm_validation_record_fqdns
+  validation_record_fqdns = [
+    for record in aws_route53_record.dogvision_acm_validation :
+    record.fqdn
+  ]
 }
 
 output "acm_dns_validation_records" {

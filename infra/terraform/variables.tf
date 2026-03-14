@@ -30,8 +30,3 @@ variable "subject_alternative_names" {
   description = "Additional domain names for the ACM certificate."
   default     = []
 }
-
-variable "acm_validation_record_fqdns" {
-  type        = list(string)
-  description = "FQDNs for ACM DNS validation records (set after creating the cert)."
-}
