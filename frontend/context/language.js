@@ -3,7 +3,7 @@ import { createContext, useContext, useMemo, useState } from "react";
 const LanguageContext = createContext(null);
 
 export function LanguageProvider({ children }) {
-  const [language, setLanguage] = useState("en");
+  const [language, setLanguage] = useState("pl");
 
   const value = useMemo(
     () => ({

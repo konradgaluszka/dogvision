@@ -4,8 +4,15 @@
 
 :root {
   color-scheme: light;
+  --color-base: 255 255 255;
+  --color-surface: 248 250 252;
+  --color-surface-2: 241 245 249;
+  --color-text: 15 23 42;
+  --color-muted: 71 85 105;
+  --color-border: 226 232 240;
+  --color-accent: 37 99 235;
 }
 
 body {
-  @apply bg-slate-950 text-slate-100;
+  @apply bg-base text-text;
 }
