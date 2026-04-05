@@ -8,44 +8,34 @@ export const copy = {
       toggle: "PL",
     },
     hero: {
-      badge: "Intelligent dog vision",
-      title: "Hello World",
+      badge: "Dog behavior support",
+      title: "Helping anxious and reactive dogs find balance",
       body:
-        "Dogvision frontend is running. Build your next-generation canine experience with a fast, static Next.js setup.",
-      ctaPrimary: "Get Started",
-      ctaSecondary: "View Offer",
+        "I help dogs struggling with fear, aggression, and overstimulation feel safe again — with evidence-based, humane methods.",
+      ctaPrimary: "Book a consultation",
+      ctaSecondary: "See offer",
     },
     home: {
-      stats: [
-        { value: "10+ yrs", label: "experience" },
-        { value: "300+", label: "dogs supported" },
-        { value: "24h", label: "reply time" },
-      ],
       services: {
-        title: "Behavior support that fits your life",
+        title: "Quick services",
         items: [
           {
-            title: "Reactivity & leash frustration",
-            body: "Step-by-step desensitization and handling plans.",
+            title: "Behavior consultation",
+            body: "In-home or online assessment with a clear plan.",
           },
           {
-            title: "Separation anxiety",
-            body: "Calm departures, safe routines, and confidence building.",
+            title: "Anxiety therapy",
+            body: "Structured work to reduce fear and panic responses.",
           },
           {
-            title: "Puppy foundations",
-            body: "Socialization, bite inhibition, and healthy habits.",
+            title: "Puppy training",
+            body: "Socialization, habits, and calm routines.",
           },
         ],
       },
-      process: {
-        title: "How we work",
-        steps: [
-          "Short intake form and a 15-minute call.",
-          "Assessment session at home or online.",
-          "Personalized plan and practical exercises.",
-          "Follow-ups to track progress.",
-        ],
+      problems: {
+        title: "Most common problems",
+        items: ["Aggression", "Separation anxiety", "Destructive behavior"],
       },
       testimonials: {
         title: "Success stories",
@@ -61,6 +51,11 @@ export const copy = {
             author: "Piotr & Mela",
           },
         ],
+      },
+      about: {
+        title: "About me",
+        body:
+          "Certified behaviorist working with an evidence-based, individual approach. Your dog’s wellbeing always comes first.",
       },
       cta: {
         title: "Ready to help your dog feel safe?",
@@ -83,17 +78,89 @@ export const copy = {
       title: "Contact Info",
       body: "Reach us at contact@dogvision.pl",
     },
-    behaviorist: {
-      hero: {
-        title: "Dog Behaviorist",
-        lead:
-          "Evidence-based behavior support for anxious, reactive, and overstimulated dogs.",
-        primaryCta: "Book a consultation",
-        secondaryCta: "See services",
-      },
-      services: {
-        title: "Services",
-        items: [
+      behaviorist: {
+        hero: {
+          title: "Dog Behaviorist",
+          lead:
+            "Evidence-based behavior support for anxious, reactive, and overstimulated dogs.",
+          primaryCta: "Book a consultation",
+          secondaryCta: "See services",
+        },
+        offer: {
+          title: "Offer",
+          toggleOpen: "Expand",
+          toggleClose: "Collapse",
+          bookButton: "Book now",
+          sections: [
+            {
+              title: "Behavior consultation",
+              price: "280 PLN",
+              subtitle: "First consultation – 280 PLN",
+              duration: "2–2.5h",
+              bullets: [
+                "Problem analysis",
+                "Understanding your dog’s behavior",
+                "Individual action plan",
+              ],
+              lines: ["Continuation / single training – 150 PLN"],
+              note: "-20% for adopted dogs within 3 months of adoption",
+            },
+            {
+              title: "Training packages",
+              price: "from 560 PLN",
+              subtitle: "Packages",
+              bullets: [
+                "Work on specific issues",
+                "Everyday communication training",
+              ],
+              lines: ["Package of 4 trainings – 560 PLN", "Package of 6 trainings – 780 PLN"],
+            },
+            {
+              title: "Nosework",
+              price: "from 120 PLN",
+              subtitle: "For overactive or reactive dogs who need calm",
+              duration: "Single session ~30 min, duo ~60 min",
+              lines: [
+                "Single session – 120 PLN",
+                "Package of 4 sessions – 400 PLN",
+                "Duo session – 80 PLN / dog",
+              ],
+              note: "Individual sessions with travel available (+X PLN)",
+            },
+            {
+              title: "Socialization walks",
+              price: "from 80 PLN",
+              subtitle: "Calm walking practice",
+              lines: ["Single walk – 80 PLN", "Package of 4 walks – 300 PLN"],
+              bullets: ["Learning calm walks", "Work on emotions"],
+            },
+            {
+              title: "Puppy starter package",
+              price: "from 560 PLN",
+              subtitle: "MINI – 4 sessions – 560 PLN",
+              bullets: [
+                "Introduction and needs assessment",
+                "2 training sessions",
+                "Training walk",
+              ],
+              note: "Package can be extended",
+              lines: ["FULL – 6 sessions – 780 PLN", "Full puppy guidance and everyday support"],
+            },
+            {
+              title: "Cooperative (medical) training",
+              price: "150 PLN",
+              subtitle: "Individual training – 150 PLN",
+              bullets: [
+                "Preparation for vet visits",
+                "Handling and procedures",
+                "Calmer dog in difficult situations",
+              ],
+            },
+          ],
+        },
+        services: {
+          title: "Services",
+          items: [
           {
             title: "Initial assessment (90 min)",
             body:
@@ -201,44 +268,34 @@ export const copy = {
       toggle: "EN",
     },
     hero: {
-      badge: "Inteligentna wizja psa",
-      title: "Witaj świecie",
+      badge: "Wsparcie behawioralne",
+      title: "Pomagam psom z lękiem i agresją wrócić do równowagi",
       body:
-        "Frontend Dogvision działa. Zbuduj nowoczesne doświadczenie dla psów w statycznym Next.js.",
-      ctaPrimary: "Zacznij teraz",
+        "Pomagam psom z lękiem, agresją i nadpobudliwością poczuć się bezpiecznie dzięki metodom opartym na nauce.",
+      ctaPrimary: "Umów konsultację",
       ctaSecondary: "Zobacz ofertę",
     },
     home: {
-      stats: [
-        { value: "10+ lat", label: "doświadczenia" },
-        { value: "300+", label: "psów objętych pomocą" },
-        { value: "24h", label: "czas odpowiedzi" },
-      ],
       services: {
-        title: "Wsparcie behawioralne dopasowane do Ciebie",
+        title: "Szybkie usługi",
         items: [
           {
-            title: "Reaktywność i frustracja na smyczy",
-            body: "Plan stopniowej pracy i bezpieczne spacery.",
+            title: "Konsultacja behawioralna",
+            body: "Wizyta domowa lub online i klarowny plan pracy.",
           },
           {
-            title: "Lęk separacyjny",
-            body: "Spokojne wyjścia, rutyny i budowanie pewności.",
+            title: "Terapia lęku",
+            body: "Strukturalna praca nad zmniejszeniem reaktywności.",
           },
           {
-            title: "Fundamenty dla szczeniąt",
-            body: "Socjalizacja, kontrola gryzienia, dobre nawyki.",
+            title: "Szkolenie szczeniąt",
+            body: "Socjalizacja, nawyki i spokojne rutyny.",
           },
         ],
       },
-      process: {
-        title: "Jak pracujemy",
-        steps: [
-          "Krótki formularz i 15‑minutowa rozmowa.",
-          "Sesja oceny w domu lub online.",
-          "Indywidualny plan i konkretne ćwiczenia.",
-          "Kolejne spotkania i monitoring postępów.",
-        ],
+      problems: {
+        title: "Najczęstsze problemy",
+        items: ["Agresja", "Lęk separacyjny", "Niszczenie rzeczy"],
       },
       testimonials: {
         title: "Historie klientów",
@@ -254,6 +311,11 @@ export const copy = {
             author: "Piotr i Mela",
           },
         ],
+      },
+      about: {
+        title: "Krótko o mnie",
+        body:
+          "Certyfikowany behawiorysta z indywidualnym podejściem i metodami opartymi na nauce. Dobrostan psa jest dla mnie priorytetem.",
       },
       cta: {
         title: "Chcesz pomóc swojemu psu poczuć się bezpiecznie?",
@@ -276,17 +338,93 @@ export const copy = {
       title: "Kontakt",
       body: "Napisz do nas: contact@dogvision.pl",
     },
-    behaviorist: {
-      hero: {
-        title: "Behawiorysta psów",
-        lead:
-          "Wsparcie oparte na nauce dla psów lękliwych, reaktywnych i nadpobudliwych.",
-        primaryCta: "Umów konsultację",
-        secondaryCta: "Zobacz usługi",
-      },
-      services: {
-        title: "Usługi",
-        items: [
+      behaviorist: {
+        hero: {
+          title: "Behawiorysta psów",
+          lead:
+            "Wsparcie oparte na nauce dla psów lękliwych, reaktywnych i nadpobudliwych.",
+          primaryCta: "Umów konsultację",
+          secondaryCta: "Zobacz usługi",
+        },
+        offer: {
+          title: "Oferta",
+          toggleOpen: "Rozwiń",
+          toggleClose: "Zwiń",
+          bookButton: "Rezerwacja",
+          sections: [
+            {
+              title: "Konsultacja behawioralna",
+              price: "280 zł",
+              subtitle: "Indywidualne podejście",
+              duration: "2–2,5h",
+              bullets: [
+                "Analiza problemu",
+                "Zrozumienie zachowania psa",
+                "Indywidualny plan działania",
+              ],
+              lines: [
+                "Pierwsza konsultacja – 280 zł",
+                "Kontynuacja / pojedynczy trening – 150 zł",
+              ],
+              note: "-20% dla psów adoptowanych do 3 miesięcy po adopcji",
+            },
+            {
+              title: "Pakiety spotkań / treningów",
+              price: "od 560 zł",
+              subtitle: "Pakiety",
+              bullets: [
+                "Praca nad konkretnymi problemami",
+                "Nauka codziennej komunikacji",
+              ],
+              lines: ["Pakiet 4 treningów – 560 zł", "Pakiet 6 treningów – 780 zł"],
+            },
+            {
+              title: "Nosework",
+              price: "od 120 zł",
+              subtitle:
+                "Dla psów nadpobudliwych, reaktywnych, potrzebujących wyciszenia",
+              duration: "Pojedyncze zajęcia ~30 min, duet ~60 min",
+              lines: [
+                "Pojedyncze zajęcia – 120 zł",
+                "Pakiet 4 zajęć – 400 zł",
+                "Zajęcia w duecie – 80 zł / pies",
+              ],
+              note: "Możliwość zajęć indywidualnych z dojazdem (+X zł)",
+            },
+            {
+              title: "Spacery socjalizacyjne",
+              price: "od 80 zł",
+              subtitle: "Spokojne spacery",
+              lines: ["Spacer pojedynczy – 80 zł", "Pakiet 4 spacerów – 300 zł"],
+              bullets: ["Nauka spokojnego spaceru", "Praca nad emocjami"],
+            },
+            {
+              title: "Pakiet startowy dla szczeniaka",
+              price: "od 560 zł",
+              subtitle: "MINI – 4 spotkania – 560 zł",
+              bullets: [
+                "Wprowadzenie i omówienie potrzeb",
+                "2 treningi",
+                "Spacer treningowy",
+              ],
+              note: "Możliwość rozszerzenia pakietu",
+              lines: ["KOMPLET – 6 spotkań – 780 zł", "Pełne prowadzenie szczeniaka"],
+            },
+            {
+              title: "Trening kooperacyjny (medyczny)",
+              price: "150 zł",
+              subtitle: "Trening indywidualny – 150 zł",
+              bullets: [
+                "Przygotowanie do wizyt u weterynarza",
+                "Praca z dotykiem i zabiegami",
+                "Spokojniejszy pies w trudnych sytuacjach",
+              ],
+            },
+          ],
+        },
+        services: {
+          title: "Usługi",
+          items: [
           {
             title: "Konsultacja wstępna (90 min)",
             body:

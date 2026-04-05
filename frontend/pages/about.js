@@ -9,7 +9,7 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-base via-surface to-surface-2">
       <Navbar />
-      <main className="mx-auto w-full max-w-5xl px-6 py-16">
+      <main className="mx-auto w-full max-w-6xl px-6 py-16">
         <section className="rounded-3xl border border-border/80 bg-surface p-10 shadow-2xl shadow-slate-200/60">
           <p className="text-xs uppercase tracking-[0.4em] text-muted">
             {text.hero.badge}

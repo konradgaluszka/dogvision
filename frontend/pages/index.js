@@ -8,87 +8,75 @@ function Home() {
   const text = copy[language];
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-base via-surface to-surface-2">
+    <div className="min-h-screen bg-white text-slate-900">
       <Navbar />
 
-      <main className="mx-auto w-full max-w-5xl px-6 py-16">
-        <section className="rounded-3xl border border-border/80 bg-surface p-10 shadow-2xl shadow-slate-200/60">
-          <p className="text-xs uppercase tracking-[0.4em] text-muted">
+      <main className="mx-auto w-full max-w-6xl px-6 py-16">
+        <section className="rounded-none border-2 border-emerald-600 bg-white p-10">
+          <p className="text-sm uppercase tracking-[0.35em] text-slate-500">
             {text.hero.badge}
           </p>
-          <h1 className="mt-4 text-4xl font-semibold text-text md:text-5xl">
+          <h1 className="mt-4 text-5xl font-semibold text-slate-900 md:text-6xl">
             {text.hero.title}
           </h1>
-          <p className="mt-4 max-w-xl text-base text-muted">
+          <p className="mt-4 max-w-xl text-lg text-slate-600">
             {text.hero.body}
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
-            <button className="rounded-full bg-text px-6 py-3 text-sm font-semibold text-base transition hover:-translate-y-0.5 hover:bg-slate-800">
+            <button className="rounded-md border-2 border-emerald-600 px-6 py-3 text-base font-semibold text-emerald-700 transition hover:bg-emerald-50">
               {text.hero.ctaPrimary}
             </button>
             <Link
-              className="rounded-full border border-border px-6 py-3 text-sm font-semibold text-text transition hover:border-slate-400"
+              className="rounded-md border-2 border-slate-300 px-6 py-3 text-base font-semibold text-slate-800 transition hover:border-slate-400"
               href="/offer"
             >
               {text.hero.ctaSecondary}
             </Link>
           </div>
-          <div className="mt-10 grid gap-6 border-t border-border/80 pt-8 sm:grid-cols-3">
-            {text.home.stats.map((stat) => (
-              <div key={stat.label}>
-                <p className="text-2xl font-semibold text-text">
-                  {stat.value}
-                </p>
-                <p className="mt-1 text-xs uppercase tracking-[0.3em] text-muted">
-                  {stat.label}
-                </p>
-              </div>
-            ))}
-          </div>
         </section>
 
         <section id="offer" className="mt-16">
-          <h2 className="text-2xl font-semibold text-text">
+          <h2 className="text-3xl font-semibold text-slate-900">
             {text.home.services.title}
           </h2>
           <div className="mt-6 grid gap-6 md:grid-cols-3">
             {text.home.services.items.map((item) => (
               <div
-                className="rounded-2xl border border-border/80 bg-surface p-6"
+                className="rounded-none border-2 border-slate-400 bg-white p-6"
                 key={item.title}
               >
-                <h3 className="text-lg font-semibold text-text">
+                <h3 className="text-xl font-semibold text-slate-900">
                   {item.title}
                 </h3>
-                <p className="mt-3 text-sm text-muted">{item.body}</p>
+                <p className="mt-3 text-base text-slate-600">{item.body}</p>
               </div>
             ))}
           </div>
         </section>
 
         <section className="mt-16 grid gap-8 md:grid-cols-2">
-          <div className="rounded-2xl border border-border/80 bg-surface p-6">
-            <h2 className="text-xl font-semibold text-text">
-              {text.home.process.title}
+          <div className="rounded-none border-2 border-emerald-600 bg-white p-6">
+            <h2 className="text-2xl font-semibold text-slate-900">
+              {text.home.problems.title}
             </h2>
-            <ol className="mt-4 space-y-3 text-sm text-muted">
-              {text.home.process.steps.map((step) => (
-                <li key={step}>{step}</li>
+            <ul className="mt-4 space-y-3 text-base text-slate-600">
+              {text.home.problems.items.map((item) => (
+                <li key={item}>{item}</li>
               ))}
-            </ol>
+            </ul>
           </div>
-          <div className="rounded-2xl border border-border/80 bg-surface p-6">
-            <h2 className="text-xl font-semibold text-text">
+          <div className="rounded-none border-2 border-emerald-600 bg-white p-6">
+            <h2 className="text-2xl font-semibold text-slate-900">
               {text.home.testimonials.title}
             </h2>
-            <div className="mt-4 space-y-4 text-sm text-muted">
+            <div className="mt-4 space-y-4 text-base text-slate-600">
               {text.home.testimonials.items.map((item) => (
                 <div
-                  className="rounded-xl border border-border/80 bg-surface-2 p-4"
+                  className="rounded-none border-2 border-slate-400 bg-[#faf8f4] p-4"
                   key={item.author}
                 >
                   <p>“{item.quote}”</p>
-                  <p className="mt-2 text-xs text-muted">
+                  <p className="mt-2 text-sm text-slate-500">
                     — {item.author}
                   </p>
                 </div>
@@ -97,39 +85,48 @@ function Home() {
           </div>
         </section>
 
-        <section
-          id="contact"
-          className="mt-16 rounded-2xl border border-border/80 bg-surface p-6"
-        >
-          <h2 className="text-xl font-semibold text-text">
-            {text.contact.title}
+        <section className="mt-16 rounded-none border-2 border-slate-400 bg-white p-6">
+          <h2 className="text-2xl font-semibold text-slate-900">
+            {text.home.about.title}
           </h2>
-          <p className="mt-4 text-sm text-muted">
-            {text.contact.body}
+          <p className="mt-4 text-base text-slate-600">
+            {text.home.about.body}
           </p>
         </section>
 
-        <section className="mt-16 rounded-3xl border border-border/80 bg-gradient-to-r from-surface to-surface-2 p-10">
-          <h2 className="text-2xl font-semibold text-text">
+        <section className="mt-16 rounded-none border-2 border-emerald-600 bg-white p-10">
+          <h2 className="text-3xl font-semibold text-slate-900">
             {text.home.cta.title}
           </h2>
-          <p className="mt-3 max-w-2xl text-sm text-muted">
+          <p className="mt-3 max-w-2xl text-base text-slate-600">
             {text.home.cta.body}
           </p>
           <div className="mt-6 flex flex-wrap gap-4">
             <Link
-              className="rounded-full bg-text px-6 py-3 text-sm font-semibold text-base transition hover:-translate-y-0.5 hover:bg-slate-800"
+              className="rounded-md border-2 border-emerald-600 px-6 py-3 text-base font-semibold text-emerald-700 transition hover:bg-emerald-50"
               href="/offer#contact"
             >
               {text.home.cta.button}
             </Link>
             <Link
-              className="rounded-full border border-border px-6 py-3 text-sm font-semibold text-text transition hover:border-slate-400"
+              className="rounded-md border-2 border-slate-300 px-6 py-3 text-base font-semibold text-slate-800 transition hover:border-slate-400"
               href="/offer"
             >
               {text.hero.ctaSecondary}
             </Link>
           </div>
+        </section>
+
+        <section
+          id="contact"
+          className="mt-16 rounded-none border-2 border-slate-400 bg-white p-6"
+        >
+          <h2 className="text-2xl font-semibold text-slate-900">
+            {text.contact.title}
+          </h2>
+          <p className="mt-4 text-base text-slate-600">
+            {text.contact.body}
+          </p>
         </section>
       </main>
     </div>
